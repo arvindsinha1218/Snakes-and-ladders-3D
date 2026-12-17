@@ -1,12 +1,14 @@
 # Snakes and Ladders 3D
 
+**[Play now in your browser](https://arvindsinha1218.github.io/Snakes-and-ladders-3D/)**
+
 ![The game in play: a fox, frog, rabbit and penguin on a stepped, colourful board with snakes and ladders, on a palm-tree island](screenshot.png)
 
 A 3D animated snakes and ladders game that runs in the browser. Animal pieces hop up a stepped board on a tropical island, climb ladders hand over hand, and get swallowed by snakes that strike when you land on them.
 
 One to four players, each a person or the computer, sharing one screen.
 
-## Run it
+## Run it yourself
 
 Download or clone the repo and open `index.html` in a modern browser. There is nothing to install or build.
 
