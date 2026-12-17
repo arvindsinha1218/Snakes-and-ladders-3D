@@ -1,5 +1,7 @@
 # Snakes and Ladders 3D
 
+![The game in play: a fox, frog, rabbit and penguin on a stepped, colourful board with snakes and ladders, on a palm-tree island](screenshot.png)
+
 A 3D animated snakes and ladders game that runs in the browser. Animal pieces hop up a stepped board on a tropical island, climb ladders hand over hand, and get swallowed by snakes that strike when you land on them.
 
 One to four players, each a person or the computer, sharing one screen.
@@ -59,6 +61,6 @@ Your game is saved in your browser after each turn, so you can close the page an
 
 ## How it's made
 
-Everything is in `index.html`: plain HTML, CSS and JavaScript, with [three.js](https://threejs.org) r128 for the 3D. The models, textures and sounds are all generated in code, so there are no asset files.
+Everything is in `index.html`: plain HTML, CSS and JavaScript, with [three.js](https://threejs.org) r128 for the 3D. The models, textures and sounds are all generated in code, so the game needs no asset files.
 
 To move a ladder or snake, edit the `LADDERS` and `SNAKES` lists near the top of the script. Each entry is `from: to`. The board, models and rules all follow those lists. The snake colours are set for up to eight snakes, so add a pair to `SKIN` for each extra one.
