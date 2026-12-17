@@ -64,3 +64,7 @@ Your game is saved in your browser after each turn, so you can close the page an
 Everything is in `index.html`: plain HTML, CSS and JavaScript, with [three.js](https://threejs.org) r128 for the 3D. The models, textures and sounds are all generated in code, so the game needs no asset files.
 
 To move a ladder or snake, edit the `LADDERS` and `SNAKES` lists near the top of the script. Each entry is `from: to`. The board, models and rules all follow those lists. The snake colours are set for up to eight snakes, so add a pair to `SKIN` for each extra one.
+
+## License
+
+Released under the [MIT License](LICENSE).
