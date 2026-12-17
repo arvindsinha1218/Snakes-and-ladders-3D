@@ -56,6 +56,7 @@ The first player to reach square 100 wins.
 | Zoom | Scroll, or pinch on a touch screen |
 | Reset the view | Double-click the board |
 | Follow camera on or off | Camera button, top right |
+| Full screen | Corner-arrows button, top right, or F. Not available on iPhone |
 | Sound on or off | Speaker button, top right |
 | Speed up the animation | **Faster moves**, in **Players and rules** |
 
